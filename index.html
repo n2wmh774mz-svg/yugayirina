@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study Korea Helper</title>
+
+<style>
+body{
+font-family:Arial;
+background:#f5f5f5;
+margin:0;
+}
+
+header{
+background:#003366;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+.card{
+background:white;
+margin:20px;
+padding:20px;
+border-radius:10px;
+}
+
+button{
+padding:10px;
+background:#003366;
+color:white;
+border:none;
+border-radius:5px;
+}
+
+input{
+padding:10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Study Korea Helper</h1>
+<p>외국인 유학생 생활도우미</p>
+</header>
+
+<div class="card">
+<h2>생활 정보</h2>
+<ul>
+<li>외국인등록증 안내</li>
+<li>건강보험 정보</li>
+<li>은행 계좌 개설</li>
+<li>교통카드 사용법</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>한국어 단어 메모</h2>
+
+<input id="word">
+
+<button onclick="addWord()">추가</button>
+
+<ul id="list"></ul>
+</div>
+
+<script>
+function addWord(){
+let word=document.getElementById("word").value;
+
+if(word=="") return;
+
+let li=document.createElement("li");
+li.innerText=word;
+
+document.getElementById("list").appendChild(li);
+
+document.getElementById("word").value="";
+}
+</script>
+
+</body>
+</html>
